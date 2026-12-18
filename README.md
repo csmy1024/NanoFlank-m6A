@@ -23,7 +23,7 @@ python tools/fetch_encoder.py ../birna_bert
 
 ## Quick start
 
-The example generates four synthetic windows. One contains candidates at both boundaries and another contains none. Use a new example directory and output file.
+The commands below generate four synthetic windows (including boundary-candidate and empty-mask edge cases) and run inference into a fresh directory:
 
 ```bash
 python tools/make_example.py ../example_windows
@@ -76,7 +76,7 @@ The independent test and the five-method comparison used the same final model. T
 
 All evaluation windows contained at least one reference-positive candidate. Background candidates lacked a positive annotation. The labels describe genomic sites and do not establish the modification state of individual RNA molecules.
 
-The following command checks partition counts and summarizes the five folds. It also recomputes AP and ROC-AUC from grouped scores for both test evaluations. It uses only the Python standard library (Python 3.10 or later).
+Run the following script (standard library only, Python 3.10+) to verify partition counts, summarize the five folds, and recompute AP and ROC-AUC from the grouped test scores:
 
 ```bash
 python tools/check_results.py
@@ -90,7 +90,7 @@ The [released results](results/) include grouped score counts without read ident
 
 ## Citation
 
-The accompanying manuscript is unpublished.
+The accompanying manuscript is currently under review:
 
 > NanoFlank-m6A: Nanopore m⁶A site prediction using a pre-trained RNA language model and candidate-guided flank retrieval
 
