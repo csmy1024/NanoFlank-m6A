@@ -1,0 +1,10 @@
+# Versions used for the public synthetic inference check (Python 3.9).
+# The manuscript training environment is listed in README.md.
+torch==2.8.0
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.6.1
+transformers==4.57.6
+einops==0.8.1
+safetensors==0.7.0
+huggingface-hub==0.36.0

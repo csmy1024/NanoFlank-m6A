@@ -1,0 +1,6 @@
+method	sites	reference_positive	background	ap	roc_auc
+NanoFlank-m6A	465	397	68	0.9865	0.9276
+Dorado m6A	465	397	68	0.9073	0.6397
+DeepRM	465	397	68	0.9027	0.6618
+SWARM	465	397	68	0.8886	0.5499
+m6Anet	465	397	68	0.9074	0.6301

@@ -1,0 +1,75 @@
+{
+  "sequence_encoder": "buetnlpbio/birna-bert",
+  "revision": "35bceaf6bae841d407d27e74e1ce2afe11f0bda6",
+  "frozen": true,
+  "mix_last_n": 1,
+  "unfreeze_last_n": 0,
+  "max_len": 101,
+  "fusion_dim": 192,
+  "hidden": 96,
+  "cfr": 1,
+  "local_radius": 4,
+  "flank_distance_bands_nt": [
+    [
+      5,
+      10
+    ],
+    [
+      11,
+      25
+    ],
+    [
+      26,
+      50
+    ]
+  ],
+  "dropout": 0.3,
+  "cv": {
+    "patience": 5,
+    "max_epochs": 30,
+    "best_epochs": [
+      4,
+      5,
+      3,
+      4,
+      6
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "final_fit": {
+    "seed": 42,
+    "training_windows": 260919,
+    "epochs": 4,
+    "drop_last": false,
+    "candidate_threshold": 0.6366171479225159
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "batch_size": 8,
+    "accumulation_steps": 16,
+    "max_grad_norm": 5
+  },
+  "token_ids": {
+    "cls": 2,
+    "sep": 3,
+    "A": 5,
+    "C": 6,
+    "G": 7,
+    "T": 8
+  },
+  "loss": {
+    "gamma_neg": 4,
+    "gamma_pos": 1,
+    "clip": 0.05,
+    "lambda_loc": 0.1
+  },
+  "norm_max_rows": 200000
+}

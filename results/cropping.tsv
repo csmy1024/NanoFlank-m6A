@@ -1,0 +1,2 @@
+validation_sites	reference_positive	background	attention_retained_min	mean_nt_full	mean_nt_cropped	mean_ap_full	mean_ap_cropped
+4800	2394	2406	0.90	101	62.76	0.9884	0.9806

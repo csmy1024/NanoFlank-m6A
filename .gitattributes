@@ -1,0 +1,7 @@
+* -text
+*.py -text
+*.npz binary
+*.npy binary
+*.gz binary
+*.safetensors binary
+*.tsv text eol=lf

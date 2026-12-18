@@ -1,0 +1,7 @@
+condition	ap_mean	ap_sd	roc_auc_mean	roc_auc_sd	delta_ap_in_thousandths	mean_absolute_probability_change
+Full	0.9574	0.0028	0.9827	0.0014	0.0000	0.000000
+Bypass	0.9562	0.0030	0.9823	0.0015	-1.2094	0.014638
+Content-only	0.9574	0.0028	0.9827	0.0014	+0.0015	0.000093
+Distance-only	0.9565	0.0028	0.9824	0.0015	-0.8464	0.014338
+Uniform	0.9565	0.0028	0.9824	0.0015	-0.8479	0.014338
+Value-only	0.9567	0.0028	0.9825	0.0015	-0.7296	0.013306

@@ -1,0 +1,2 @@
+model	windows	candidate_observations	reference_positive	background	ap	roc_auc
+NanoFlank-m6A	47694	258672	57113	201559	0.9521556001489673	0.9795164060409435

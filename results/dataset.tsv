@@ -1,0 +1,4 @@
+partition	components	windows	candidates	reference_positive	background
+Full dataset	3138	308613	1682106	366494	1315612
+Independent test set	471	47694	258672	57113	201559
+Five-fold CV pool	2667	260919	1423434	309381	1114053
